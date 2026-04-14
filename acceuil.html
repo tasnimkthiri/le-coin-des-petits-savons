@@ -88,28 +88,5 @@
         <p>&copy; 2024 [Tasnim Kthiri]. Tous droits réservés.</p>
         <!-- Commentaire : Le footer contient des informations de copyright. -->
     </footer>
-    <script>// Sélectionner le bouton de soumission et le formulaire
-        const submitButton = document.querySelector('button[type="submit"]');
-        const resetButton = document.querySelector('button[type="reset"]');
-        
-        // Ajouter un événement de soumission du formulaire
-        submitButton.addEventListener('click', function(event) {
-            // Empêcher l'envoi réel du formulaire pour éviter un rafraîchissement de la page
-            event.preventDefault();
-            
-            // Afficher un message de confirmation (facultatif)
-            alert("Formulaire soumis avec succès!");
-        
-            // Réinitialiser tous les champs du formulaire
-            const formulaire = document.querySelector('form');
-            formulaire.reset();
-        });
-        
-        // Optionnel : Réinitialiser le formulaire quand on clique sur le bouton "reset"
-        resetButton.addEventListener('click', function() {
-            const formulaire = document.querySelector('form');
-            formulaire.reset();
-        });
-        </script>
 </body>
 </html>

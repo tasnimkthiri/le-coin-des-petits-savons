@@ -261,22 +261,7 @@
         </section>
     </main>
 
-    <script>
-        // Script pour la recherche dans la page
-        const searchInput = document.getElementById('search');
-        searchInput.addEventListener('input', function () {
-            const query = searchInput.value.toLowerCase();
-            const exercises = document.querySelectorAll('.exercise');
-            exercises.forEach(function (exercise) {
-                const title = exercise.querySelector('p');
-                if (title && title.textContent.toLowerCase().includes(query)) {
-                    exercise.style.display = 'block';
-                } else {
-                    exercise.style.display = 'none';
-                }
-            });
-        });
-    </script>
+   
 </body>
 
 </html>

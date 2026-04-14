@@ -89,11 +89,6 @@ label {
     letter-spacing: 1px; /* Espacement entre les lettres */
 }
 
-/* Style pour les éléments de liste */
-ul li:nth-child(odd) {
-    background-color: var(--secondary-color); /* Couleur de fond alternée */
-}
-
 /* Animation de fondu pour les éléments */
 @keyframes fadeIn { 
     from {
@@ -136,7 +131,7 @@ input.form-control:focus, select.form-control:focus {
 /* Style pour les petits écrans (tablettes et mobiles) */
 @media (max-width: 768px) {
     div {
-        width: 90%; /* Largeur réduite sur les petits écrans */
+        width: 80%; /* Largeur réduite sur les petits écrans */
     }
 }
 
@@ -162,7 +157,7 @@ p {
     text-align: center; /* Centrer le texte */
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* Police élégante */
     font-size: medium; /* Taille de la police */
-    text-transform: none; /* Aucune transformation du texte */
+   
 }
 
 /* Validation des champs de formulaire */
@@ -213,7 +208,7 @@ nav ul {
     padding: 0; /* Enlève le padding */
     margin: 0; /* Enlève la marge */
     display: flex; /* Utilise un modèle de boîte flexible */
-    justify-content: center; /* Centre les éléments */
+    justify-content: center; /* Centrer les éléments */
     align-items: center; /* Aligne les éléments verticalement */
 }
 
@@ -249,7 +244,7 @@ nav ul li a:hover {
 
 /* Style du champ de recherche */
 input[type="search"], select {
-    margin: 10px 0; /* Marge */
+    margin: 10px ; /* Marge */
     padding: 10px; /* Espacement interne */
     width: calc(100% - 22px); /* Largeur calculée */
 }
@@ -266,7 +261,7 @@ label {
 
 /* Style spécifique au champ de message */
 #message {
-    width: 100%; /* Prend toute la largeur disponible */
+    width: 90%;/* Prend toute la largeur disponible */
     height: 150px; /* Hauteur fixe */
     padding: 10px; /* Espacement interne */
     border: 2px solid #ccc; /* Bordure grise */
